@@ -1,0 +1,8 @@
+# Prueba 1: caso simple, sin fragmentacion externa relevante
+CREAR P1 100
+CREAR P2 200
+CREAR P3 50
+ESTADO
+LIBERAR P2
+CREAR P4 150
+ESTADO

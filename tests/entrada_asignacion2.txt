@@ -1,0 +1,9 @@
+# Prueba 2: genera fragmentacion externa al liberar procesos no contiguos
+CREAR P1 300
+CREAR P2 100
+CREAR P3 200
+LIBERAR P1
+LIBERAR P3
+ESTADO
+CREAR P4 250
+ESTADO

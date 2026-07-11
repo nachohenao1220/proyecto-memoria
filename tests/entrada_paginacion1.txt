@@ -1,0 +1,11 @@
+# Prueba de paginacion: memoria virtual 8192, fisica 4096, pagina 1024
+# (numPaginas = 8, numMarcos = 4)
+ASIGNAR_PAGINA 0
+ASIGNAR_PAGINA 1
+ASIGNAR_PAGINA 2
+TRADUCIR 10
+TRADUCIR 4100
+ESTADO
+LIBERAR_PAGINA 1
+ASIGNAR_PAGINA 3
+ESTADO

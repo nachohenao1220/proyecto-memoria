@@ -1,0 +1,15 @@
+CXX = g++
+CXXFLAGS = -std=c++17 -Wall -Iinclude
+
+SRC = $(wildcard src/*.cpp)
+TARGET = simulador_memoria
+
+all: $(TARGET)
+
+$(TARGET): $(SRC)
+	$(CXX) $(CXXFLAGS) $(SRC) -o $(TARGET)
+
+clean:
+	rm -f $(TARGET)
+
+.PHONY: all clean
